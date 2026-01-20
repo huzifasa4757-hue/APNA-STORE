@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Category APNA STORE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">APNA STORE</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#toys">Toys</a></li>
+                <li><a href="#makeup">Makeup</a></li>
+                <li><a href="#clothes">Clothes</a></li>
+                <li><a href="#watches">Watches</a></li>
+                <li><a href="#perfumes">Perfumes</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <img src="group pic.jpeg" alt="Store Leaders Group" class="full-banner">
+        <div class="hero-overlay">
+            <h1>Meet Our Team Leaders</h1>
+            <p>1st Semester ICT Project</p>
+        </div>
+    </section>
+
+    <section id="toys" class="container">
+        <h2 class="section-title">Toy Collection</h2>
+        <div class="grid">
+            <div class="card"><img src="toy1.jpeg"><h3>Labubu</h3><p>Rs 1500</p><button onclick="openBuy('Labubu')">Buy Now</button></div>
+            <div class="card"><img src="Toy2.jpeg"><h3>Wooden Capital ABC</h3><p>Rs 600</p><button onclick="openBuy('Capital ABC')">Buy Now</button></div>
+            <div class="card"><img src="Toy3.jpeg"><h3>Toy Gun</h3><p>Rs 800</p><button onclick="openBuy('Toy Gun')">Buy Now</button></div>
+            <div class="card"><img src="Toy4.jpeg"><h3>Plastic Rings</h3><p>Rs 700</p><button onclick="openBuy('Plastic Rings')">Buy Now</button></div>
+            <div class="card"><img src="Toy5.jpeg"><h3>Dancing Cactus</h3><p>Rs 1500</p><button onclick="openBuy('Dancing cactus')">Buy Now</button></div>
+        </div>
+    </section>
+
+    <section id="makeup" class="container">
+        <h2 class="section-title">Makeup Products</h2>
+        <div class="grid">
+            <div class="card"><img src="makeup1.jpeg"><h3>3 in 1 mini makeup palette</h3><p>Rs 700</p><button onclick="openBuy('Makeup palate')">Buy Now</button></div>
+            <div class="card"><img src="makeup 2.jpeg"><h3>3 in 1 Makeup Stick</h3><p>Rs 350</p><button onclick="openBuy('Makeup stick')">Buy Now</button></div>
+            <div class="card"><img src="makeup3.jpeg"><h3>3 in 1 makeup deal</h3><p>Rs 1200</p><button onclick="openBuy('Makeup deal')">Buy Now</button></div>
+            <div class="card"><img src="makeup4.jpeg"><h3>Makeup blinder</h3><p>Rs 350</p><button onclick="openBuy('Blinder')">Buy Now</button></div>
+            <div class="card"><img src="makeup5.jpeg"><h3>Makeup brush Set</h3><p>Rs 1600</p><button onclick="openBuy('Brush')">Buy Now</button></div>
+        </div>
+    </section>
+
+    <section id="clothes" class="container">
+        <h2 class="section-title">Ladies Clothes</h2>
+        <div class="grid">
+            <div class="card"><img src="dress1.jpeg"><h3>Dress 1</h3><p>Rs 3000</p><button onclick="openBuy('dress 1')">Buy Now</button></div>
+            <div class="card"><img src="dress 2.jpeg"><h3>Dress 2</h3><p>Rs 3000</p><button onclick="openBuy('dress 2')">Buy Now</button></div>
+            <div class="card"><img src="dress 3.jpeg"><h3>Dress 3</h3><p>Rs 2000</p><button onclick="openBuy('dress 3')">Buy Now</button></div>
+            <div class="card"><img src="dress 4.jpeg"><h3>Dress 4</h3><p>Rs 4500</p><button onclick="openBuy('dress 4')">Buy Now</button></div>
+            <div class="card"><img src="Dress 5.jpeg"><h3>Dress 5</h3><p>Rs 3000</p><button onclick="openBuy('Dress 5')">Buy Now</button></div>
+        </div>
+    </section>
+
+    <section id="watches" class="container">
+        <h2 class="section-title">Elegant Watches</h2>
+        <div class="grid">
+            <div class="card"><img src="watch 1.jpeg"><h3>Couple Watch</h3><p>Rs 2500</p><button onclick="openBuy('Couple Watch')">Buy Now</button></div>
+            <div class="card"><img src="watch 2.jpeg"><h3>Aura Watch</h3><p>Rs 1500</p><button onclick="openBuy('Aura Watch')">Buy Now</button></div>
+            <div class="card"><img src="watch 3.jpeg"><h3>Stylish Watch</h3><p>Rs 2000</p><button onclick="openBuy('Stylish watch')">Buy Now</button></div>
+            <div class="card"><img src="watch 4.jpeg"><h3>Women Stylish Watch</h3><p>Rs 1500</p><button onclick="openBuy('Women stylish watch')">Buy Now</button></div>
+            <div class="card"><img src="watch 5.jpeg"><h3>Women Stylish Watch</h3><p>Rs 700</p><button onclick="openBuy('Women Stylish Watch')">Buy Now</button></div>
+        </div>
+    </section>
+
+    <section id="perfumes" class="container">
+        <h2 class="section-title">Luxurious Perfumes</h2>
+        <div class="grid">
+            <div class="card"><img src="perfume 1.jpeg"><h3>Natural love perfume</h3><p>Rs 2500</p><button onclick="openBuy('Natural love')">Buy Now</button></div>
+            <div class="card"><img src="perfume 2.jpeg"><h3>VOY for men</h3><p>Rs 1500</p><button onclick="openBuy('VOY')">Buy Now</button></div>
+            <div class="card"><img src="perfume 3.jpeg"><h3>Janan</h3><p>Rs 2000</p><button onclick="openBuy('JANAN')">Buy Now</button></div>
+            <div class="card"><img src="perfume 4.jpeg"><h3>Wanted</h3><p>Rs 1500</p><button onclick="openBuy('WANTED')">Buy Now</button></div>
+            <div class="card"><img src="perfume 5.jpeg"><h3>Black is Black</h3><p>Rs 700</p><button onclick="openBuy('Black is black')">Buy Now</button></div>
+        </div>
+    </section>
+
+    <div id="buyModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3>Order Details</h3>
+            <form action="https://formspree.io/f/xeeelvrp" method="POST">
+                <input type="text" name="Product" id="prodName" readonly>
+                <input type="text" name="BuyerName" placeholder="Full Name" required>
+                <input type="email" name="BuyerEmail" placeholder="Your Gmail" required>
+                <input type="tel" name="Phone" placeholder="Phone Number" required>
+                <textarea name="Address" placeholder="Home Address" required></textarea>
+                <button type="submit">Send Order</button>
+            </form>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <h2>Contact Store</h2>
+        <div class="contact-box">
+            <a href="mailto:huzifasa4757@gmail.com" class="c-link"><i class="fas fa-envelope"></i> Gmail Us</a>
+            <a href="https://wa.me/03277114455" target="_blank" class="c-link wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+    </footer>
+
+    <script>
+        function openBuy(name) {
+            document.getElementById('buyModal').style.display = "block";
+            document.getElementById('prodName').value = "Buying: " + name;
+        }
+        function closeModal() {
+            document.getElementById('buyModal').style.display = "none";
+        }
+    </script>
+</body>
+</html>
